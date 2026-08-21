@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# VS Code local settings
+.vscode/
+
+# Raw Kaggle dataset
+data/raw/
+
+# Row-level processed data derived from the original dataset
+data/processed/model_predictions.csv
+
+# Large model artifact
+models/random_forest.pkl
+
+# Common Python environments
+.venv/
+venv/
+env/
+
+# OS temporary files
+.DS_Store
+Thumbs.db
